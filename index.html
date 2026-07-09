@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Your Name] — Frontend Developer</title>
+<meta name="description" content="[Your Name] is a Frontend Developer building fast, accessible interfaces.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor dot (desktop only, via CSS) -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">[YN]<span class="dot">.</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Let's talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+  <div class="hero-inner">
+    <p class="eyebrow mono">// frontend developer</p>
+    <h1 class="hero-title">
+      Building interfaces<br>
+      that feel <em>inevitable.</em>
+    </h1>
+    <p class="hero-sub">
+      I'm <strong>[Your Name]</strong> — I design and build fast, accessible, detail-obsessed
+      web experiences. [Currently based in your city / open to remote roles].
+    </p>
+    <div class="hero-actions">
+      <a href="#work" class="btn btn-primary">View my work</a>
+      <a href="#contact" class="btn btn-ghost">Say hello <span class="arrow">→</span></a>
+    </div>
+
+    <div class="hero-meta mono">
+      <span>[3]+ yrs experience</span>
+      <span class="sep">/</span>
+      <span>[20]+ projects shipped</span>
+      <span class="sep">/</span>
+      <span>Open to work</span>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+    <span>scroll</span>
+    <span class="scroll-line"></span>
+  </a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <p class="eyebrow mono">// about</p>
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2 class="section-title">I turn complex problems into<br>clean, usable interfaces.</h2>
+        <p>
+          [Write 2–3 sentences here about how you got into frontend development —
+          what pulled you toward the craft, and what kind of problems you like solving.
+          e.g. "I started out tinkering with WordPress themes in college and got hooked
+          on the moment a design turns into something you can actually click."]
+        </p>
+        <p>
+          [Add a second paragraph about your current focus or specialty — e.g. performance,
+          design systems, animation, accessibility, or a particular stack you love working in.
+          Mention what you're doing now: freelancing, a company name, or open to opportunities.]
+        </p>
+        <a href="[link-to-your-resume.pdf]" class="link-underline mono">Download résumé ↗</a>
+      </div>
+
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-num">[98]</span>
+          <span class="stat-label mono">avg. Lighthouse score</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">[20+]</span>
+          <span class="stat-label mono">projects delivered</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">[12]</span>
+          <span class="stat-label mono">happy clients</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">[3]</span>
+          <span class="stat-label mono">years of craft</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="skills" id="skills">
+  <div class="section-inner">
+    <p class="eyebrow mono">// stack</p>
+    <h2 class="section-title">Tools I reach for.</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 class="mono">languages</h3>
+        <ul>
+          <li>JavaScript (ES6+)</li>
+          <li>TypeScript</li>
+          <li>HTML5 &amp; CSS3</li>
+          <li>[Python]</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="mono">frameworks</h3>
+        <ul>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>[Vue / Svelte]</li>
+          <li>Tailwind CSS</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="mono">tooling</h3>
+        <ul>
+          <li>Git &amp; GitHub</li>
+          <li>Vite / Webpack</li>
+          <li>Figma</li>
+          <li>[Docker]</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="mono">also comfortable with</h3>
+        <ul>
+          <li>Three.js / WebGL</li>
+          <li>REST &amp; GraphQL APIs</li>
+          <li>[Node.js]</li>
+          <li>[Your extra skill]</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="work" id="work">
+  <div class="section-inner">
+    <p class="eyebrow mono">// selected work</p>
+    <h2 class="section-title">Things I've built.</h2>
+
+    <div class="work-grid">
+
+      <article class="work-card">
+        <div class="work-tab mono">project-01.tsx</div>
+        <div class="work-body">
+          <div class="work-thumb thumb-1" aria-hidden="true"></div>
+          <h3>[Project One Name]</h3>
+          <p>[One or two lines describing the project — what it does and who it's for.
+             e.g. "A real-time dashboard for tracking e-commerce analytics, built with React and D3."]</p>
+          <div class="tag-row mono">
+            <span>[React]</span><span>[TypeScript]</span><span>[Node]</span>
+          </div>
+          <div class="work-links mono">
+            <a href="[live-link]">Live ↗</a>
+            <a href="[github-link]">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-tab mono">project-02.tsx</div>
+        <div class="work-body">
+          <div class="work-thumb thumb-2" aria-hidden="true"></div>
+          <h3>[Project Two Name]</h3>
+          <p>[Describe the second project — the problem it solves and one detail
+             you're proud of, e.g. a performance win or a tricky interaction you built.]</p>
+          <div class="tag-row mono">
+            <span>[Next.js]</span><span>[Tailwind]</span><span>[Stripe]</span>
+          </div>
+          <div class="work-links mono">
+            <a href="[live-link]">Live ↗</a>
+            <a href="[github-link]">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-tab mono">project-03.tsx</div>
+        <div class="work-body">
+          <div class="work-thumb thumb-3" aria-hidden="true"></div>
+          <h3>[Project Three Name]</h3>
+          <p>[Describe the third project. Keep it concrete: what tech, what outcome,
+             what made it interesting to build.]</p>
+          <div class="tag-row mono">
+            <span>[Vue]</span><span>[Firebase]</span><span>[PWA]</span>
+          </div>
+          <div class="work-links mono">
+            <a href="[live-link]">Live ↗</a>
+            <a href="[github-link]">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-tab mono">project-04.tsx</div>
+        <div class="work-body">
+          <div class="work-thumb thumb-4" aria-hidden="true"></div>
+          <h3>[Project Four Name]</h3>
+          <p>[Fourth project description. If you have fewer than four projects,
+             delete this card — or duplicate the block above to add more.]</p>
+          <div class="tag-row mono">
+            <span>[Three.js]</span><span>[WebGL]</span><span>[GSAP]</span>
+          </div>
+          <div class="work-links mono">
+            <a href="[live-link]">Live ↗</a>
+            <a href="[github-link]">Code ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <p class="eyebrow mono">// contact</p>
+    <h2 class="contact-title">Got a project in mind?<br>Let's build it.</h2>
+    <p class="contact-sub">I'm currently [available for freelance work / open to full-time roles].
+       The fastest way to reach me is email.</p>
+
+    <a href="mailto:[your.email@example.com]" class="contact-email">[your.email@example.com]</a>
+
+    <div class="contact-links mono">
+      <a href="[https://github.com/yourhandle]">GitHub ↗</a>
+      <a href="[https://linkedin.com/in/yourhandle]">LinkedIn ↗</a>
+      <a href="[https://twitter.com/yourhandle]">Twitter / X ↗</a>
+      <a href="[https://your-other-link.com]">Dribbble / Behance ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <span class="mono">© <span id="year"></span> [Your Name]. All rights reserved.</span>
+    <span class="mono">Built with HTML, CSS &amp; Three.js</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
